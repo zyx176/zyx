@@ -24,6 +24,5 @@ The example uses generated tensors only; it contains no household measurements o
 
 ## Version and reproduction scope
 
-The source files here were copied from the current workspace. Research code continued to evolve after the J7 experiments reported in the manuscript: for example, the current model has a `boundary_head` that is absent from the archived J7 checkpoint. Later optional routing and phase-related branches are also present. Consequently, this folder must not be described as the exact historical training snapshot, nor as sufficient by itself to reproduce the manuscript tables.
 
 Dataset preprocessing, federated experiment orchestration, complete configurations, model checkpoints, trained weights, reference datasets, experiment logs, results and evaluation scripts are not included. Reproduction of a reported result requires a separately verified experiment-specific source version, full configuration, data protocol, dependencies and checkpoints. Before providing code to reviewers, check the journal's reproducibility requirements and any anonymity rules.
