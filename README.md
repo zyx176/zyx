@@ -22,7 +22,4 @@ python -B example_core.py
 
 The example uses generated tensors only; it contains no household measurements or experiment results. No files are produced by the check.
 
-## Version and reproduction scope
-
-
-Dataset preprocessing, federated experiment orchestration, complete configurations, model checkpoints, trained weights, reference datasets, experiment logs, results and evaluation scripts are not included. Reproduction of a reported result requires a separately verified experiment-specific source version, full configuration, data protocol, dependencies and checkpoints. Before providing code to reviewers, check the journal's reproducibility requirements and any anonymity rules.
+ 
