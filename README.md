@@ -1,7 +1,6 @@
 # FedReST core framework
 
-This folder contains the current research implementation of the FedReST model and its principal client- and server-side mechanisms. It is a code-reading package, not a complete reproduction package for the submitted experiments.
-
+This folder contains the current research implementation of the FedReST model and its principal client- and server-side mechanisms. 
 ## Contents
 
 - `core/model.py`: convolutional encoder, simplex projections, reconstruction and classification heads.
